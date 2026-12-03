@@ -3,7 +3,7 @@
   "versionCode": 2,
   "releaseDate": "2025-02-28",
   "minAndroidSdk": 24,
-  "downloadUrl": "https://github.com/your-username/MusicApp/releases/latest/download/app-release.apk",
+  "downloadUrl": "https://nimble-frost-q9x146m.tmp.now/downloads/music-app-1.1-debug.apk",
   "changelog": [
     "Lossless FLAC audio playback engine with tiered LRU disk cache",
     "Dynamic LRC synchronized lyrics engine & instant English translation",
