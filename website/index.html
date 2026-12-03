@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music App - Hi-Res Audio & Extension Portal</title>
+  <meta name="description" content="Experience high-fidelity FLAC audio streaming, synced lyrics, and extensible JS plugin architecture for Android.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="glow-bg"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <div class="brand-logo">🎵</div>
+        <span class="brand-title">Music App</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#extensions">Extensions</a></li>
+        <li><a href="#install">Install Guide</a></li>
+        <li><a href="#developers">Developers</a></li>
+      </ul>
+      <a href="https://github.com/your-username/MusicApp/releases/latest" target="_blank" class="btn btn-primary">
+        <span>Download APK</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span>Version 1.1 Released • Lossless & Synced Lyrics</span>
+      </div>
+      <h1 class="hero-title">
+        The Ultimate Next-Gen <br>
+        <span class="gradient-text">High Fidelity Music Experience</span>
+      </h1>
+      <p class="hero-subtitle">
+        Enjoy Hi-Res FLAC audio playback, automated synced LRC lyrics with translation,
+        and custom extensions powered by QuickJS engine.
+      </p>
+
+      <div class="hero-cta">
+        <a href="https://github.com/your-username/MusicApp/releases/latest" target="_blank" class="btn btn-primary" style="padding: 16px 36px; font-size: 17px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Android APK
+        </a>
+        <a href="#extensions" class="btn btn-secondary" style="padding: 16px 32px; font-size: 17px;">
+          Explore Extensions
+        </a>
+      </div>
+
+      <!-- Public Extension Repository Copy Box -->
+      <div class="repo-box">
+        <div class="repo-info">
+          <div class="repo-label">Official Extension Repository URL</div>
+          <div class="repo-url-text" id="repoUrlText">https://your-username.github.io/MusicApp/registry.json</div>
+        </div>
+        <button class="btn btn-outline" id="copyRepoBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy Repository Link
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Engineered for Perfection</h2>
+        <p class="section-subtitle">A high-performance Android architecture designed for music lovers.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🎧</div>
+          <h3 class="card-title">Lossless FLAC Engine</h3>
+          <p class="card-desc">Support for 24-bit / 96kHz Studio Master audio with custom Media3 ExoPlayer integration, low-latency audio buffering, and gapless playback.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📝</div>
+          <h3 class="card-title">Synced LRC & Translation</h3>
+          <p class="card-desc">Real-time synchronized line-by-line LRC lyrics parsed automatically with instant multi-language translation (powered by LRCLIB & GTX).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧩</div>
+          <h3 class="card-title">QuickJS Plugin Engine</h3>
+          <p class="card-desc">Extend streaming sources, catalog search, and custom audio providers through JavaScript extensions running inside an isolated QuickJS sandbox.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3 class="card-title">Tiered L1 / L2 LRU Cache</h3>
+          <p class="card-desc">Ultra-fast memory + disk cache architecture storing artwork, audio segments, and track metadata with zero network redundancy.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3 class="card-title">Dynamic Material 3 UI</h3>
+          <p class="card-desc">Automatic color extraction from album artwork generates real-time UI palettes with smooth fluid Compose animations.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🔒</div>
+          <h3 class="card-title">Privacy & Offline First</h3>
+          <p class="card-desc">No tracking, no required cloud account. Full offline support for your local device audio library and downloaded tracks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extensions Directory Section -->
+  <section class="section" id="extensions" style="background: var(--bg-surface-elevated);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Hosted Extensions Repository</h2>
+        <p class="section-subtitle">Public users can import this repository directly in Music App settings.</p>
+      </div>
+
+      <div class="ext-list" id="extensionsList">
+        <!-- Extensions loaded via JavaScript or static fallback -->
+        <div class="ext-item">
+          <div class="ext-meta">
+            <div>
+              <div class="ext-title">SpotiFLAC Hi-Res Audio <small style="color: var(--text-dim);">v1.2.0</small></div>
+              <div class="ext-desc">Stream losslessly encoded Hi-Res FLAC & 320kbps MP3 tracks.</div>
+              <div style="margin-top: 6px;">
+                <span class="ext-tag">flac</span>
+                <span class="ext-tag">lossless</span>
+                <span class="ext-tag">audio</span>
+              </div>
+            </div>
+          </div>
+          <a href="./extensions/spotiflac.js" download class="btn btn-secondary" style="padding: 8px 16px; font-size: 13px;">Download JS</a>
+        </div>
+
+        <div class="ext-item">
+          <div class="ext-meta">
+            <div>
+              <div class="ext-title">LRCLIB Synced Lyrics <small style="color: var(--text-dim);">v1.1.0</small></div>
+              <div class="ext-desc">Fetch synchronized LRC lyrics and translations for international catalog tracks.</div>
+              <div style="margin-top: 6px;">
+                <span class="ext-tag">lyrics</span>
+                <span class="ext-tag">lrc</span>
+                <span class="ext-tag">translation</span>
+              </div>
+            </div>
+          </div>
+          <a href="./extensions/lyrics_lrclib.js" download class="btn btn-secondary" style="padding: 8px 16px; font-size: 13px;">Download JS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation Steps -->
+  <section class="section" id="install">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Quick Installation Guide</h2>
+        <p class="section-subtitle">Get started in 3 simple steps.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3 class="card-title">Download APK</h3>
+          <p class="card-desc">Download the latest release APK from our official website or GitHub repository release page.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3 class="card-title">Install & Open</h3>
+          <p class="card-desc">Open the downloaded `.apk` file on your Android device (Android 7.0+ required) and allow local audio permissions.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3 class="card-title">Add Repo URL</h3>
+          <p class="card-desc">Navigate to <strong>Settings &rarr; Extension Repositories</strong> and paste our public repository link to enable online search and streaming extensions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Developer Documentation Section -->
+  <section class="section" id="developers" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Build Your Own JS Extension</h2>
+        <p class="section-subtitle">Create custom audio & lyrics providers with simple JavaScript.</p>
+      </div>
+
+      <div class="card" style="font-family: monospace; font-size: 14px; background: #0a0a0f; color: #a7f3d0; border-color: rgba(16, 185, 129, 0.3);">
+        <pre>// Sample Extension JS Structure (index.js)
+const manifest = {
+  id: "my-custom-provider",
+  name: "My Music Provider",
+  version: "1.0.0",
+  types: ["search", "stream"],
+  permissions: { network: ["*"], allowHttp: false }
+};
+
+// Return track results for search queries
+function search(query) {
+  const response = http.get("https://api.example.com/search?q=" + encodeURIComponent(query));
+  const data = JSON.parse(response.body);
+  return data.tracks.map(item => ({
+    id: item.id,
+    title: item.title,
+    artist: item.artist,
+    streamUrl: item.audio_url
+  }));
+}
+
+globalThis.__extensionManifest = manifest;</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Music App. Open Source & Publicly Available for Android users worldwide.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

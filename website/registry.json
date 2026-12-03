@@ -1,0 +1,38 @@
+{
+  "name": "Official Music App Public Extension Repository",
+  "version": "1.0.0",
+  "description": "High quality JS extensions for FLAC audio streaming, synced lyrics, and metadata search.",
+  "author": "Music App Community",
+  "extensions": [
+    {
+      "id": "spotiflac-provider",
+      "name": "SpotiFLAC Extension",
+      "displayName": "SpotiFLAC Hi-Res Audio",
+      "version": "1.2.0",
+      "description": "Stream losslessly encoded Hi-Res FLAC & 320kbps MP3 tracks from high fidelity sources.",
+      "downloadUrl": "./extensions/spotiflac.js",
+      "iconUrl": "https://raw.githubusercontent.com/feathericons/feather/master/icons/disc.svg",
+      "category": "audio",
+      "tags": ["flac", "hi-res", "streaming", "lossless"],
+      "updatedAt": "2025-02-28",
+      "minAppVersion": "1.1",
+      "runtime": "js",
+      "author": "MusicApp Team"
+    },
+    {
+      "id": "lrclib-lyrics-provider",
+      "name": "LRCLIB Lyrics Engine",
+      "displayName": "LRCLIB Synced Lyrics",
+      "version": "1.1.0",
+      "description": "Fetch real-time synchronized LRC lyrics and translations for international music catalogs.",
+      "downloadUrl": "./extensions/lyrics_lrclib.js",
+      "iconUrl": "https://raw.githubusercontent.com/feathericons/feather/master/icons/align-left.svg",
+      "category": "lyrics",
+      "tags": ["lyrics", "lrc", "sync", "translation"],
+      "updatedAt": "2025-02-28",
+      "minAppVersion": "1.0",
+      "runtime": "js",
+      "author": "LRCLIB Open API"
+    }
+  ]
+}
